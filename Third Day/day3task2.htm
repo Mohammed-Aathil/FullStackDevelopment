@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Registration Form</title>
+</head>
+<body>
+    <fieldset>
+        <legend align="center">Employee Registration Form</legend>
+       <form name="form1" method="post" action="">
+         <table>
+                 <tr>
+                    <td><label><b>First Name:</b></label></td>
+                    <td><input type="text" name="fname" required placeholder="First Name" minlength="3" maxlength="40"></td>
+                </tr>
+
+            <tr>
+            <td><label><b>Last Name:</b></label></td>
+            <td><input type="text" name="lname" required placeholder="Last Name" minlength="1" maxlength="40"></td>
+            </tr>
+
+
+            <tr>
+                <td><label><b>Date of Birth:</b></label></td>
+            <td><input type="date" name="dob" required></td>
+            </tr>
+
+
+            <tr>
+                <td><label><b>E-mail</b></label></td>
+            <td><input type="email" name="mailid"></td>
+            </tr>
+
+
+            <tr>
+            <td><label><b>Gender</b></label></td>
+            <td>
+            <input type="radio" name="gender" value="Male">Male
+            <input type="radio" name="gender" value="Female">Female
+            </td>
+            </tr>
+
+
+            <tr>
+            <td><label><b>Address</b></label></td>
+            <td><textarea type="text" name="address" rows="3" cols="20"></textarea></td>
+            </tr>
+
+
+            <tr>
+            <td><label><b>Technical Skills</b></label></td>
+            <td>
+            <input type="checkbox" name="skills" value="Programming">Programming
+            <input type="checkbox" name="skills" value="Testing">Testing
+            </td>
+            </tr>
+
+
+            <tr>
+            <td><label><b>Location</b></label></td>
+            <td><select name="place" required>
+                <option disabled selected>Select</option>
+                <optgroup label="SouthIndia">
+                    <option>TamilNadu</option>
+                    <option>Kerala</option>
+                    <option>Telegana</option>
+                    <option>Karnataka</option>
+                    <option>Andra Pradesh</option>
+                </optgroup>
+            </select></td>
+            </tr>
+
+
+            <tr>
+            <td><label><b>Employee IDCard</b></label></td>
+            <td><input type="file" name="emid" required></td>
+            </tr>
+
+
+            <tr>
+            <td><label><b>Secret Key</b></label></td>
+            <td><input type="password" name="skey" required></td>
+            </tr>
+
+
+            <tr>
+            <td colspan="2" align="center">
+            <input type="submit" name="sub" value="Register">
+            </td>
+            </tr>
+            </table>
+        </form>
+    </fieldset>
+            
+           
+</body>
+</html>
