@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Registration Form</title>
+</head>
+<body>
+    <fieldset>
+        <legend align="center">Employee Registration Form</legend>
+        <form name="form1" method="post" action="">
+            <label><b>First Name:</b></label>
+            <input type="text" name="fname" required placeholder="First Name" minlength="3" maxlength="40"><br><br>
+            <label><b>Last Name:</b></label>
+            <input type="text" name="lname" required placeholder="Last Name" minlength="1" maxlength="40"><br><br>
+            <label><b>Date of Birth:</b></label>
+            <input type="date" name="dob" required><br><br>
+            <label><b>E-mail</b></label>
+            <input type="email" name="mailid"><br><br>
+            <label><b>Gender</b></label>
+            <input type="radio" name="gender" value="Male">Male
+            <input type="radio" name="gender" value="Female">Female<br><br>
+            <label><b>Address</b></label>
+            <textarea type="text" name="address" rows="3" cols="20"></textarea><br><br>
+            <label><b>Technical Skills</b></label>
+            <input type="checkbox" name="skills" value="Programming">Programming
+            <input type="checkbox" name="skills" value="Testing">Testing<br><br>
+            <label><b>Location</b></label>
+            <select name="place" required>
+                <option disabled selected>Select</option>
+                <optgroup label="SouthIndia">
+                    <option>TamilNadu</option>
+                    <option>Kerala</option>
+                    <option>Telegana</option>
+                    <option>Karnataka</option>
+                    <option>Andra Pradesh</option>
+                </optgroup>
+            </select><br><br>
+            <label><b>Employee IDCard</b></label>
+            <input type="file" name="emid" required><br><br>
+                        <label><b>Secret Key</b></label>
+            <input type="password" required><br><br>
+<input type="submit" name="sub" value="Register">
+
+        </form>
+    </fieldset>
+</body>
+</html>
