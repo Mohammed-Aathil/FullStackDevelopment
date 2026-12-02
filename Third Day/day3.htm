@@ -17,6 +17,7 @@
         <input>
     </form><br><br>
 
+
     <!-- The Label tag is used to define a label for the form element -->
       <form>
         <label>Name</label>
@@ -24,6 +25,7 @@
          <label>Address</label>
         <input>
     </form><br><br>
+
 
     <!-- The Input tag is used to create a input field to the form element and get a input from the user -->
           <form>
@@ -33,7 +35,157 @@
         <input>
     </form>
 
+
+    <!-- The type=text attribute is used to create a text input field -->
+        <form>
+        <label>Name</label>
+        <input type="text">
+    </form><br><br>
+
+
+    <!-- The type=password attribute is used to create a password input field -->
+        <form>
+        <label>Password</label>
+        <input type="password">
+    </form><br><br>
     
+
+    <!-- The type=email attribute is used to create an email input field -->
+        <form>
+        <label>Email</label>
+        <input type="email">
+    </form><br><br>
+
+
+    <!-- The type=number attribute is used to create a number input field -->
+        <form>
+        <label>Number</label>
+        <input type="number">
+    </form><br><br>
+
+
+    <!-- The type=date attribute is used to create a date input field -->
+        <form>
+        <label>Date</label>
+        <input type="date">
+    </form><br><br>
+
+
+    <!-- The type=radio attribute is used to create a radio button input field,it means it allows the user to select only one option from a group of options -->
+        <form>
+        <label>Gender</label>
+        <input type="radio" name="gender" value="Male">Male
+        <input type="radio" name="gender" value="Female">Female
+    </form><br><br>
+
+
+    <!-- The type=checkbox attribute is used to create a checkbox input field,it means it allows the user to select multiple options from a group of options -->
+        <form>
+        <label>Technical Skills</label>
+        <input type="checkbox" name="skills" value="Programming">Programming
+        <input type="checkbox" name="skills" value="Testing">Testing
+    </form><br><br>
+
+
+    <!-- The type=file attribute is used to create a file input field,it means it allows the user to select a file from their computer -->
+        <form>
+        <label>Employee IDCard</label>
+        <input type="file" name="emid">
+    </form><br><br>
+
+
+    <!-- The type=submit attribute is used to create a submit button,it means it allows the user to submit the form -->
+        <form>
+        <input type="submit" name="sub" value="Register">
+    </form><br><br>
+
+
+    <!-- The type=reset attribute is used to create a reset button,it means it allows the user to reset the form -->
+        <form>
+        <input type="reset" name="res" value="Reset">
+    </form><br><br>
+
+
+    <!-- The name attribute is used to identify the form element and is used to reference the form data after the form is submitted ,it accesses the form data from the server -->
+            <form>
+        <label>Name</label>
+        <input type="text" name="empname">
+    </form>
+
+    <!-- The option attribute is used to create options for a dropdown list -->
+    <form>
+        <label>Country</label>
+        <select name="country">
+            <option value="usa">USA</option>
+            <option value="canada">Canada</option>
+            <option value="uk">UK</option>
+        </select>
+    </form><br><br>
+
+
+    <!-- The optgroup attribute is used to group options in a dropdown list and it is useful for organizing the options -->
+    <form>
+        <label>Country</label>
+        <select name="country">
+            <optgroup label="North America">
+                <option value="usa">USA</option>
+                <option value="canada">Canada</option>
+            </optgroup>
+            <optgroup label="Europe">
+                <option value="uk">UK</option>
+                <option value="germany">Germany</option>
+            </optgroup>
+        </select>
+    </form><br><br>
+
+
+    <!-- The textarea attribute is used to create a multi-line text input field -->
+    <form>
+        <label>Address</label>
+        <textarea name="address"></textarea>
+    </form><br><br>
+
+
+    <!-- The color input field is used to create a color picker and it allows the user to select a color -->
+    <form>
+        <label>Favorite Color</label>
+        <input type="color" name="favcolor">
+    </form><br><br>
+
+
+    <!-- The date input field is used to create a date picker and it allows the user to select a date -->
+    <form>
+        <label>Birth Date</label>
+        <input type="date" name="birthdate">
+    </form><br><br>
+
+
+    <!-- The time input field is used to create a time picker and it allows the user to select a time -->
+    <form>
+        <label>Preferred Time</label>
+        <input type="time" name="preferredtime">
+    </form><br><br>
+
+
+    <!-- The datetime-local input field is used to create a date and time picker and it allows the user to select both a date and a time -->
+    <form>
+        <label>Event Date and Time</label>
+        <input type="datetime-local" name="eventdatetime">
+    </form><br><br>
+
+    <!-- The range input field is used to create a slider control and it allows the user to select a value within a specified range -->
+    <form>
+        <label>Rating</label>
+        <input type="range" name="rating" min="0" max="10">
+    </form><br><br>
+
+    <!-- The file input field is used to create a file upload control and it allows the user to select a file from their computer -->
+    <form>
+        <label>Upload File</label>
+        <input type="file" name="myfile">
+    </form><br><br>
+
+
 
 </body>
 </html>
