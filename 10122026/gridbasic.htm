@@ -1,31 +1,56 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <style>
-        .naveen{
-            display: grid;
-            gap:20px;
-            grid-template-columns:;
-        }
-       .p{
-        background-color: palevioletred;
-        border:1px solid black;
-        padding:10px;
-       }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+  .parent{
+    display:grid;
+    grid-template-columns: repeat(12,1fr);
+    gap:4px;
+  }
+  .a1{
+   background-color: palegoldenrod;
+   text-align: center;
+       border-radius: 100px;
+       
+  }
+  .a2{
+   background-color: palegreen;
+   text-align: center;
+       border-radius: 100px;
+  }
+  .a3{
+   background-color: paleturquoise;
+   text-align: center;
+       border-radius: 100px;
+  }
+  .a4{
+   background-color: palevioletred;
+   text-align: center;
+       border-radius: 100px;
+  }
+  </style>
 </head>
 <body>
-<div class="naveen">
-    <div class="p">Tamil</div>
-    <div class="p">English</div>
-    <div class="p">Maths</div>
-    <div class="p">Physics</div>
-    <div class="p">Chemistry</div>
-    <div class="p">Biology</div>
-    <div class="p">Computer Science</div>
-</div>
+  <div class="parent">
+    <div class="a1">MLA</div>
+    <div class="a2">MP</div>
+    <div class="a3">CM</div>
+    <div class="a4">PM</div>
+    <div class="a1">MLA</div>
+    <div class="a2">MP</div>
+    <div class="a3">CM</div>
+    <div class="a4">PM</div>
+       <div class="a1">MLA</div>
+    <div class="a2">MP</div>
+    <div class="a3">CM</div>
+    <div class="a4">PM</div>
+    <div class="a1">MLA</div>
+    <div class="a2">MP</div>
+    <div class="a3">CM</div>
+    <div class="a4">PM</div>
+  </div>
 </body>
 </html>
