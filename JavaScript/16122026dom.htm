@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="name">Mohammed Aathil J</p>
+    <p class="course">Full Stack</p>
+    <p class="course">Data Science</p>
+    <b>Hello Aathil</b>
+    <b>Hello Naveen</b>
+    <b>Hello Hashid</b>
+    <p class="ran">Ruby</p>
+    <p class="rod">Daddy</p>
+    <p class="rod">Smile</p>
+</body>
+<script>
+    let byId = document.getElementById("name");
+    byId.style.color="green";
+
+    let byClass = document.getElementsByClassName("course");
+    byClass[0].style.color="blue";
+    byClass[1].style.color="red";
+
+    let byTag = document.getElementsByTagName("b");
+    byTag[0].style.color="yellow";
+    byTag[1].style.color="violet";
+    byTag[2].style.color="pink";
+
+    let one = document.querySelector(".ran");
+    one.style.color="red";
+
+    let two = document.querySelectorAll(".rod");
+    two[0].style.color="green";
+    two[1].style.color="red";
+
+
+</script>
+</html>
