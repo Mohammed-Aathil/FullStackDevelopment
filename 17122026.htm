@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="abc"></p>
+    <button id="bton">Button</button>
+    <script>
+        Time="11";
+        if(Time<=10){
+       console.log("Good Morning");
+        }
+        else{
+            console.log("Too Late Morning");
+        }
+
+        Month="7"
+        if(Month<=4){
+            console.log("Jan-Apr");
+        }
+        else if(Month<=8){
+            console.log("May-Aug");
+        }
+        else if(Month<=12){
+            console.log("Sep-Dec");
+        }
+        else{
+            console.log("Invalid Month");
+        }
+
+        coupon = 2;
+        let couponResult;
+        switch(coupon){
+            case 0:
+            couponResult="Better Luck Next Time";
+            break;
+            case 1:
+            couponResult="Better Luck Next Time";
+            break;
+            case 2:
+            couponResult="Better Luck Next Time";
+            break;
+            case 3:
+            couponResult="$1 Millon";
+            break;
+            default:
+            couponResult="Invalid Coupon";
+        }
+        console.log(couponResult);
+
+        const button=document.getElementById("bton");
+        button.addEventListener("click",function(){ alert("You Clicked Me")})
+
+        
+
+    </script>
+</body>
+</html>

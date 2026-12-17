@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+  <!-- Hidden stickers attached to the button: data-price and data-color -->
+  <button id="buyBtn" data-price="499" data-color="Black">
+    Buy T-Shirt
+  </button>
+
+  <p id="output">Click the button to see the hidden details.</p>
+
+  <script>
+    // Step 1: Select the button and paragraph
+    const btn = document.getElementById("buyBtn");
+    const output = document.getElementById("output");
+
+    // Step 2: Wait for a button click
+    btn.addEventListener("click", function () {
+      // Step 3: Read the hidden stickers using .dataset
+      const itemPrice = btn.dataset.price;
+      const itemColor = btn.dataset.color;
+
+      // Step 4: Display the values on screen
+      output.textContent = "Color: " + itemColor + " | Price: ₹" + itemPrice;
+    });
+  </script>
+
+</body>
+</html>
