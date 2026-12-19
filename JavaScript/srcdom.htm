@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <img id="bul" src="./images (1).jpg" alt="bulb">
+    <button id="button1">Button1</button>
+
+    <script>
+      const bulb = document.getElementById("bul");
+      const buttonOne = document.getElementById("button1");
+
+      buttonOne.addEventListener("click", function () {
+        // Make sure "images.jpg" matches the EXACT file name in your folder
+        bulb.src = "./images.jpg";
+      });
+    </script>
+</body>
+</html>

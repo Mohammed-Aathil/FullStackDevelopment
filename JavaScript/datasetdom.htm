@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id="cart" data-product-id="AS1A" data-color="red" data-size="M">Add Cart</button>
+    <p id="cartdetails"></p>
+    <script>
+     const addCart=document.getElementById("cart");
+     const cartDetails=document.getElementById("cartdetails");
+    cart.addEventListener("click", function(){
+        const itemId= addCart.dataset.productId;
+        const color= addCart.dataset.color;
+        const size= addCart.dataset.size;
+        cartDetails.textContent=`Product ID : ${itemId} Color : ${color} Size : ${size}`;
+    })
+</script>
+</body>
+</html>

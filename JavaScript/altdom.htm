@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    input {
+      display: block;
+      margin: 10px 0;
+      padding: 8px;
+      font-size: 16px;
+    }
+
+    /* Yellow highlight makes it super easy to SEE where the Tab key lands! */
+    input:focus {
+      background-color: lightyellow;
+      border: 3px solid blue;
+      outline: none;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 1. Three normal input boxes (default tabIndex is 0) -->
+  <input type="text" id="firstBox" placeholder="1. First Box">
+  <input type="text" id="middleBox" placeholder="2. Middle Box">
+  <input type="text" id="lastBox" placeholder="3. Last Box">
+
+  <!-- 2. Button to toggle Middle Box between 0 (Include) and -1 (Skip) -->
+  <button id="toggleBtn">Skip Middle Box (tabIndex = -1)</button>
+
+  <!-- 3. Paragraph to show the live .tabIndex number -->
+  <p id="output">Middle Box tabIndex: 0 (Tab stops here)</p>
+
+  <script>
+    // Line A: Grab the middle input, button, and paragraph from HTML
+    const middleBox = document.getElementById("middleBox");
+    const toggleBtn = document.getElementById("toggleBtn");
+    const output = document.getElementById("output");
+
+    // Line B: Switch .tabIndex between 0 and -1 when the button is clicked
+    toggleBtn.addEventListener("click", function () {
+      if (middleBox.tabIndex === 0) {
+        // Make Tab skip the middle box
+        middleBox.tabIndex = -1;
+        toggleBtn.textContent = "Include Middle Box (tabIndex = 0)";
+        output.textContent = "Middle Box tabIndex: " + middleBox.tabIndex + " (Tab skips it!)";
+      } else {
+        // Put the middle box back in normal Tab order
+        middleBox.tabIndex = 0;
+        toggleBtn.textContent = "Skip Middle Box (tabIndex = -1)";
+        output.textContent = "Middle Box tabIndex: " + middleBox.tabIndex + " (Tab stops here)";
+      }
+    });
+  </script>
+
+</body>
+</html>
