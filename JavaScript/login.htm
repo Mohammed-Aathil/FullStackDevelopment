@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background-color: rgb(255, 186, 89);
+        }
+        table {
+            background-color: rgb(255, 201, 129);
+        }
+    </style>
+</head>
+<body>
+    <form id="loginForm">
+        <div>
+            <table cellpadding="10" cellspacing="10">
+                <tr>
+                    <td><label for="usermail">E-mail</label></td>
+                    <td><input type="email" name="umailid" required placeholder="Enter mail id" id="usermail"></td>
+                </tr>
+                <tr>
+                    <td><label for="userpassword">Password</label></td>
+                    <td><input type="password" name="upassword" required placeholder="Enter Your Password" id="userpassword"></td>
+                </tr>
+                <tr>
+                    <td><button type="submit" name="f-submit">Login</button></td>
+                </tr>
+            </table>
+        </div>
+    </form>
+
+    <script>
+        let umailid = "mohammedaathil2023@gmail.com";
+        let upassword = "Aathil@123";
+
+        const form = document.getElementById("loginForm");
+
+        form.addEventListener("submit", function(event) {
+            let userMail = document.getElementById("usermail").value;
+            let userPassword = document.getElementById("userpassword").value;
+            if (userMail === umailid && userPassword === upassword) {
+                console.log(true);
+                alert("Login Successfully");
+            } else {
+                alert("Invalid Email or Password");
+            }
+        });
+    </script>
+</body>
+</html>

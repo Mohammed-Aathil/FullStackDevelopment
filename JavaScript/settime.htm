@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h2>OTP Verification</h2>
+
+  <button id="otpBtn">Send OTP</button>
+  <p id="msg" style="color: green;"></p>
+
+  <script>
+    const otpBtn = document.getElementById("otpBtn");
+    const msg = document.getElementById("msg");
+
+    otpBtn.addEventListener("click", function () {
+      // 1. setTimeout: Show message and hide it after 3 seconds
+      msg.textContent = "OTP sent to your phone!";
+      setTimeout(function () {
+        msg.textContent = "";
+      }, 3000);
+
+      // 2. setInterval: Lock button and count down from 10 seconds
+      let seconds = 10;
+      otpBtn.disabled = true;
+      otpBtn.textContent = "Resend OTP in " + seconds + "s";
+
+      let timer = setInterval(function () {
+        seconds--;
+        otpBtn.textContent = "Resend OTP in " + seconds + "s";
+
+        // Stop counting at 0 and unlock the button
+        if (seconds === 0) {
+          clearInterval(timer);
+          otpBtn.disabled = false;
+          otpBtn.textContent = "Resend OTP";
+        }
+      }, 1000);
+    });
+  </script>
+</body>
+</html>

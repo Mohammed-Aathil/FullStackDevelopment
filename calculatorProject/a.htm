@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <div id="note" contenteditable="true">Click here and edit me!</div>
+  <button id="toggleBtn">Lock Editing</button>
+  <p id="out"></p>
+
+  <script>
+    const note = document.getElementById("note");
+    const toggleBtn = document.getElementById("toggleBtn");
+    const out = document.getElementById("out");
+
+    toggleBtn.addEventListener("click", function () {
+      if (note.contentEditable === "true") {
+        note.contentEditable = "false";
+        toggleBtn.innerText = "Unlock Editing";
+      } else {
+        note.contentEditable = "true";
+        toggleBtn.innerText = "Lock Editing";
+      }
+
+      out.innerText =
+        'contentEditable: "' + note.contentEditable +
+        '" | isContentEditable: ' + note.isContentEditable;
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Set Time out</title>
+    <style>
+        #demo{
+            text-align: center;
+            color: rgb(240, 15, 15);
+            
+        }
+    </style>
+</head>
+<body>
+       <button onclick="startTimer()">Start</button>
+       <button onclick="stopTimer()">Cancel</button>
+
+    <h1 id="demo"></h1>
+    <script>
+        setTimeout(function(){
+            document.getElementById("demo").innerText = "Hello Naveen"
+        },5000); 
+
+        
+
+let id;
+
+function startTimer() {
+    id = setTimeout(() => {
+        alert("Welcome!");
+    }, 5000);
+}
+
+function stopTimer() {
+    clearTimeout(id);
+}
+
+
+
+let x = setTimeout(()=>{
+    document.getElementById("demo").innerText = "komban"
+},3000);
+clearTimeout(x );
+
+
+
+
+let name = "Aathil"
+
+let id = setTimeout(()=>{
+    console.log(name);
+},3000);
+
+clearTimeout(id);
+
+
+
+
+let x = setTimeout(()=>{
+    console.log("Aathil")
+},5000);
+setTimeout(()=>{
+    clearTimeout(x)
+    console.log("cancelled")
+},6000);
+
+
+</script>
+    </script>
+</body>
+</html>

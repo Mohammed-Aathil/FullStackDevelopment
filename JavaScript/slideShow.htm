@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+</head>
+
+<body>
+    <img id="photo" src="images (1).jpg">
+    <button onclick="startSlider()">Start</button>
+    <button onclick="stopSlider()">Stop</button>
+    <script>
+        
+        let image =["images (1).jpg","images (2).jpg","images (3).jpg"];
+
+        let index = 0;
+        let timer;
+        
+        function startSlider(){
+            timer = setInterval(()=>{document.getElementById("photo").src = image[index];index++;if(index>=image.length){index=0;}},2000);
+        }
+        function stopSlider(){clearInterval(timer)}
+
+
+
+    </script>
+</body>
+</html>
